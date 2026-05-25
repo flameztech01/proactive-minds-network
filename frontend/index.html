@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Non Govermental organization" />
+     <meta
+      name="keywords"
+      content="Proactive Mind Initiative, leadership, youth empowerment"
+    />
+    <meta name="author" content="Proactive Mind Initiative" />
+    <link rel="shortcut icon" href="pics/whit_trans_logo-removebg-preview.png" type="image/x-icon">
+    <title>Proctive Mind Initiative</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="index.js"></script>
+  </head>
+
+  <body>
+    <div id="lightbox">
+      <button id="lb-close">×</button>
+      <img id="lb-img" src="Pics/proa.jpg" alt="proa.jpg" />
+    </div>
+
+    <!-- ══════════ NAV ══════════ -->
+    <nav>
+      <a href="#" class="nav-brand">
+        <img
+          class="nav-logo"
+          src="Pics/whit_trans_logo-removebg-preview.png"
+          alt="Proactive Mind Initiative Logo"
+        />
+        <div class="brand-name">
+          <span class="brand-top">Proactive Mind</span>
+          <span class="brand-sub">Initiative</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="#programs">Communities</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="executives.html">Leadership</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <button id="theme-toggle" class="theme-toggle">☀️</button>
+    </nav>
+
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="about.html" onclick="closeMenu()">About</a>
+      <a href="#programs" onclick="closeMenu()">Communities</a>
+      <a href="events.html" onclick="closeMenu()">Events</a>
+      <a href="gallery.html" onclick="closeMenu()">Gallery</a>
+      <a href="executives.html" onclick="closeMenu()">Leadership</a>
+      <a href="contact.html" onclick="closeMenu()">Contact</a>
+    </nav>
+
+    <!-- ══════════ HERO ══════════ -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-logo-wrap">
+        <img
+          src="Pics/whit_trans_logo-removebg-preview.png"
+          alt="Proactive Mind Initiative"
+        />
+      </div>
+
+      <p class="hero-eyebrow">
+        Empowering Minds &nbsp;·&nbsp; Transforming Lives
+      </p>
+      <h1 class="hero-title">
+        Proactive
+        <span class="t2">Mind</span>
+        <span class="t3">Initiative</span>
+      </h1>
+      <p class="hero-tagline">
+        A movement dedicated to shaping human potential through clarity,
+        purpose, and intentional growth one mind at a time.
+      </p>
+
+      <div class="hero-cta-row">
+        <a href="events.html" class="btn-primary btn-arrow">Upcoming Events</a>
+        <a href="gallery.html" class="btn-primary btn-arrow">Our Gallery</a>
+        <a href="about.html" class="btn-outline btn-arrow">Learn More</a>
+      </div>
+      <div class="hero-divider"></div>
+    </section>
+
+    <!-- ══════════ STATS ══════════ -->
+    <section id="stats">
+      <div class="stats-inner">
+        <div class="stat-item reveal">
+          <span class="stat-n">20K+</span
+          ><span class="stat-l">Young minds Reached</span>
+        </div>
+        <div class="stats-sep"></div>
+        <div class="stat-item reveal reveal-d1">
+          <span class="stat-n">3</span><span class="stat-l">Communities</span>
+        </div>
+        <div class="stats-sep"></div>
+        <div class="stat-item reveal reveal-d2">
+          <span class="stat-n">3</span
+          ><span class="stat-l">Active Programs</span>
+        </div>
+        <div class="stats-sep"></div>
+        <div class="stat-item reveal reveal-d3">
+          <span class="stat-n">12+</span
+          ><span class="stat-l">Years of Impact</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ ABOUT ══════════ -->
+    <section id="about">
+      <div class="about-text reveal">
+        <span class="section-tag">Who We Are</span>
+        <div class="section-divider"></div>
+        <h2>A Mission Born From<br /><em>Genuine Belief</em></h2>
+        <p>
+          The ProActive Mind Initiative is a forward-thinking organization
+          dedicated to empowering young people and professionals to take charge
+          of their futures. Founded in 2013, it was built on one core belief
+          that a proactive, goal-oriented mindset is the foundation of lasting
+          success in career, academics, and life.
+        </p>
+        <p>
+          Rather than reacting to circumstances, ProActive Mind equips
+          individuals with the self-awareness, personal responsibility, and
+          drive to create opportunities rather than wait for them. It challenges
+          a reactive culture by encouraging people, especially the youth, to
+          think ahead, set intentional goals, and take ownership of their
+          growth.
+        </p>
+        <p>
+          To bring this mission to life, the organization operates through
+          school tours, hands-on skill acquisition sessions, and one-on-one
+          mentoring meeting people where they are and pushing them beyond where
+          they think they can go. Since 2013, ProActive Mind has remained
+          committed to raising a generation of self-driven individuals ready to
+          lead and thrive.
+        </p>
+        <div class="about-btns">
+          <a href="about.html" class="btn-primary btn-arrow">Learn more</a>
+        </div>
+      </div>
+      <div class="about-img reveal reveal-d1">
+        <img src="Pics/pro active mind logo.jfif" alt="Our Story" />
+        <div class="about-frame"></div>
+        <div class="about-badge">
+          <span class="b-n">2013</span>
+          <span class="b-l">founded. Year</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS SLIDER -->
+    <section id="partners-slider">
+      <div class="partners-wrapper">
+        <h2>Our Partners</h2>
+
+        <div class="partners-carousel">
+          <button class="partners-btn prev">&#10094;</button>
+
+          <div class="partners-track">
+            <!-- DUPLICATE THESE FOR EACH PARTNER -->
+            <div class="partner-slide">
+              <img src="Pics/Speedlink logo.jpeg" alt="Partner 1" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/cc.jfif" alt="Partner 1" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/images.png" alt="Partner 1" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Insight.jpeg" alt="Partner 2" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Pics/Proactive media.jpg" alt="Partner 3" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Leo rex.jpeg" alt="Partner 4" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Litec.jpeg" alt="Partner 5" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/o's enter.jpeg" alt="Partner 6" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Richlance.jpeg" alt="Partner 6" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Somi.jpeg" alt="Partner 6" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Vicky's .jpeg" alt="Partner 6" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Vico.jpeg" alt="Partner 6" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Vidana.jpeg" alt="Partner 6" />
+            </div>
+
+            <div class="partner-slide">
+              <img src="Sponsors and partners/Windel .jpeg" alt="Partner 6" />
+            </div>
+          </div>
+
+          <button class="partners-btn next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ GALLERY ══════════ -->
+    <section id="gallery">
+      <div class="gallery-header reveal">
+        <div>
+          <span class="section-tag">Our World</span>
+          <h3>Life Inside the <em>Initiative</em></h3>
+        </div>
+      </div>
+      <div class="grid-wrap" id="gridWrap">
+        <div
+          class="g-item"
+          data-img="fd55f?w=900&q=80https://www.facebook.com/photo.php?fbid=23982288418116147&set=pb.100002849725374.-2207520000&type=3"
+        >
+          <img src="Pics/Community1.jpg" alt="Community" />
+          <div class="g-overlay"></div>
+          <span class="g-label">Community</span>
+        </div>
+        <div
+          class="g-item"
+          data-img="https://www.facebook.com/photo/?fbid=23982274108117578&set=pb.100002849725374.-2207520000"
+        >
+          <img src="Pics/Growth1.jpg" alt="Growth" />
+          <div class="g-overlay"></div>
+          <span class="g-label">Growth</span>
+        </div>
+        <div
+          class="g-item"
+          data-img="https://www.facebook.com/photo/?fbid=25084486537896324&set=pb.100002849725374.-2207520000"
+        >
+          <img src="Pics/media 3.jpg" alt="People" />
+          <div class="g-overlay"></div>
+          <span class="g-label">Media</span>
+        </div>
+        <div
+          class="g-item"
+          data-img="https://www.facebook.com/photo.php?fbid=23982290301449292&set=pb.100002849725374.-2207520000&type=3"
+        >
+          <img src="Pics/Purpose.jpg" alt="Purpose" />
+          <div class="g-overlay"></div>
+          <span class="g-label">Purpose</span>
+        </div>
+        <div
+          class="g-item"
+          data-img="ac?w=900&q=8https://images.unsplash.com/photo-1529156069898-49953e39b30"
+        >
+          <img src="Pics/Impact.jpg" alt="Impact" />
+          <div class="g-overlay"></div>
+          <span class="g-label">Impact</span>
+        </div>
+        <div
+          class="g-item"
+          data-img="https://www.facebook.com/photo.php?fbid=24176294438715543&set=pb.100002849725374.-2207520000&type=3"
+        >
+          <img src="Pics/Mentorship.jpg" alt="Mentorship" />
+          <div class="g-overlay"></div>
+          <span class="g-label">Mentorship</span>
+        </div>
+        <div
+          class="g-item"
+          data-img="https://www.facebook.com/photo.php?fbid=24176239392054381&set=pb.100002849725374.-2207520000&type=3"
+        >
+          <img src="Pics/Learning.jpg" alt="Learning" />
+          <div class="g-overlay"></div>
+          <span class="g-label">Learning</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ PROGRAMS ══════════ -->
+    <section id="programs">
+      <div class="programs-inner">
+        <div class="programs-header reveal">
+          <span class="section-tag">What We Offer</span>
+          <h2>Our <em>Community</em></h2>
+          <p>
+            Two flagship Communities built to meet people where they are and
+            carry them to where they need to be.
+          </p>
+        </div>
+        <div class="programs-grid">
+          <a href="media.html" class="prog-card reveal">
+            <img src="Pics/proactive media1.jpg" alt="Mind Development" />
+            <div class="prog-grad"></div>
+            <span class="prog-num">01</span>
+            <div class="prog-body">
+              <p class="prog-tag">Community One</p>
+              <h3 class="prog-title">Proactive<br />Media</h3>
+
+              <div class="prog-btn">
+                <div class="prog-btn-line"></div>
+                <span>Learn More</span>
+              </div>
+            </div>
+          </a>
+          <a href="ladies.html" class="prog-card reveal reveal-d1">
+            <img src="Pics/Ladies Hero 1.jpg" alt="Community Growth" />
+            <div class="prog-grad"></div>
+            <span class="prog-num">02</span>
+            <div class="prog-body">
+              <p class="prog-tag">Community 2 Two</p>
+              <h3 class="prog-title">Proactive<br />Ladies Network</h3>
+              <div class="prog-btn">
+                <div class="prog-btn-line"></div>
+                <span>Learn More</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ VALUES ══════════ -->
+    <section id="values">
+      <div class="values-header reveal">
+        <span class="section-tag">What Drives Us</span>
+        <h2>Our Core <em>Values</em></h2>
+        <p>
+          Every program, partnership, and decision we make is anchored to these
+          principles.
+        </p>
+      </div>
+      <div class="values-grid">
+        <div class="val-card reveal">
+          <div class="val-icon">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
+              />
+            </svg>
+          </div>
+          <h4 class="val-title">Proactive Thinking</h4>
+          <p class="val-desc">
+            We believe growth starts before the moment of crisis. We train minds
+            to anticipate, plan, and act with intention empowering individuals
+            to take charge of their future rather than wait for direction..
+          </p>
+        </div>
+        <div class="val-card reveal reveal-d1">
+          <div class="val-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 8v4l3 3" />
+            </svg>
+          </div>
+          <h4 class="val-title">Action-Oriented Approach</h4>
+          <p class="val-desc">
+            The group promotes taking initiative (such as organizing events like
+            the ProActive Mind Initiative YES BL SUMMIT) and skill acquisition
+            to improve employability and personal growth.
+          </p>
+        </div>
+        <div class="val-card reveal reveal-d2">
+          <div class="val-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h4 class="val-title">School Tours and Mentoring</h4>
+          <p class="val-desc">
+            share.The initiative, through partners like WhatNext Africa,
+            conducts tours to schools to educate students on making proactive,
+            positive life decisions.
+          </p>
+        </div>
+        <div class="val-card reveal">
+          <div class="val-icon">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+              />
+            </svg>
+          </div>
+          <h4 class="val-title">Focus on Responsibility</h4>
+          <p class="val-desc">
+            It teaches that being proactive means shifting from a "victim"
+            mindset to a "creator" mindset, accepting responsibility for one's
+            life circumstances.
+          </p>
+        </div>
+        <div class="val-card reveal reveal-d1">
+          <div class="val-icon">
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+              />
+            </svg>
+          </div>
+          <h4 class="val-title">Empowerment & Development</h4>
+          <p class="val-desc">
+            The initiative focuses on fostering a "ProActive" mindset,
+            encouraging individuals to act independently and take charge of
+            their future rather than waiting for direction.
+          </p>
+        </div>
+        <div class="val-card reveal reveal-d2">
+          <div class="val-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              />
+            </svg>
+          </div>
+          <h4 class="val-title">Global Perspective</h4>
+          <p class="val-desc">
+            Our roots are local, but our vision spans continents. We draw from
+            diverse wisdom traditions to build programs that transcend borders.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CEO ══════════ -->
+    <section id="ceo">
+      <div class="ceo-inner">
+        <div class="ceo-img-col reveal">
+          <img class="ceo-img" src="Pics/proa.jpg" alt="CEO" />
+          <div class="ceo-overlay"></div>
+          <div class="ceo-frame"></div>
+          <div class="ceo-logo-badge">
+            <img src="Pics/whit_trans_logo-removebg-preview.png" alt="Logo" />
+          </div>
+          <div class="ceo-office-tag">CEO Office</div>
+        </div>
+        <div class="ceo-content reveal reveal-d1">
+          <p class="ceo-role">Founder &amp; Chief Executive Officer</p>
+          <h2 class="ceo-name">Mr. Precious Chiemeka<br />Idika</h2>
+          <p class="ceo-tagline">Visionary. Advocate. Builder.</p>
+          <blockquote class="ceo-quote">
+            "A proactive mind does not wait for the world to change. It
+            understands that it is the world and it starts from within."
+          </blockquote>
+          <p class="ceo-bio">
+            Mr. Idika has spent a decade at the intersection of psychology,
+            leadership, and community development. Before the vision for the
+            ProActive Mind Initiative took shape, he was a storyteller at heart
+            capturing life, people, and purpose through the lens of a camera.
+            That same passion for seeing and believing in the potential within
+            every frame is what ultimately led him to build something greater.
+            His work has since influenced policy, education, and personal
+            transformation across Africa and beyond, all rooted in one question:
+            what happens when people are truly believed in?
+          </p>
+          <div class="ceo-btns">
+            <a href="ceo.html" class="btn-primary btn-arrow"
+              >The CEO's Office</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ TESTIMONIALS ══════════ -->
+    <section id="testimonials">
+      <div class="test-header reveal">
+        <span class="section-tag">Voices of Change</span>
+        <h2>What People <em>Say</em></h2>
+      </div>
+      <div class="test-grid">
+        <div class="test-card reveal">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">
+            "The ProActive Mind Initiative has been truly transformative. From
+            the YES BL Summit to leading the ProActive Ladies Network, I have
+            grown in confidence, leadership, and purpose."
+          </p>
+          <div class="test-author">
+            <img
+              class="test-avatar"
+              src="Executies/forstina.jpeg"
+              alt="Proactive ladies Director"
+            />
+            <div>
+              <div class="test-name">Azukwuo Chinemerem Forstina</div>
+              <div class="test-role">
+                Director, Proactive Ladies and Assistant Protocol Officer
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal reveal-d1">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">
+            Proactive Mind Initiatives has exposed me to what true leadership
+            really means. It has also created opportunities to connect with
+            proactive minds and high-profile leaders, making the experience both
+            impactful and growth-driven.
+          </p>
+          <div class="test-author">
+            <img class="test-avatar" src="Executies/ee.png" alt="Leo-rexx" />
+            <div>
+              <div class="test-name">Eze Sorochi Leonard</div>
+              <div class="test-role">
+                Abia State Chapter President, Proactive Mind Initiative
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal reveal-d2">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">
+            Proactive Minds Initiative is an impactful platform committed to
+            empowering young people through leadership, innovation, and skill
+            development. This is evident in their flagship YES Business and
+            Leadership Summit, which inspires and connects young minds for
+            purposeful growth. "
+          </p>
+          <div class="test-author">
+            <img class="test-avatar" src="Executies/tokoni.jfif" alt="" />
+            <div>
+              <div class="test-name">Tokoni George</div>
+              <div class="test-role">
+                Financial Secretary & Assistant Sponsorship/ Partnership & Skill
+                Acquisition Manager
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CTA BAND ══════════ -->
+    <section id="cta-band">
+      <div class="cta-bg"></div>
+      <div class="cta-band-inner reveal">
+        <span class="section-tag">Ready to Begin?</span>
+        <h2>Take the First Step Toward a <em>Proactive Life</em></h2>
+        <p>
+          Whether you are an individual, a community, or an organisation — there
+          is a place for you in this movement.
+        </p>
+        <div class="cta-row">
+          <a href="school.html" class="btn-primary btn-arrow"
+            >Proactive School tours</a
+          >
+          <a href="executives.html" class="btn-outline btn-arrow"
+            >Executive Team</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ FOOTER ══════════ -->
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#" class="footer-brand">
+            <img
+              class="footer-logo"
+              src="Pics/whit_trans_logo-removebg-preview.png"
+              alt="Logo"
+            />
+            <span class="footer-name">Proactive Mind Initiative</span>
+          </a>
+          <p class="footer-desc">
+            A movement dedicated to shaping human potential through clarity,
+            purpose, and intentional growth one mind at a time.
+          </p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="#programs">Programs</a></li>
+              <li><a href="executives.html">Leadership</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Programs</h4>
+            <ul>
+              <li><a href="events.html">YES BL SUMMIT</a></li>
+              <li><a href="ladies.html">Proactive Ladies Network</a></li>
+              <li><a href="media.html">Proactive Media 2</a></li>
+              <li><a href="ceo.html">CEO Office</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          © 2026 Proactive Mind Initiative. All rights reserved.
+        </p>
+        <div class="footer-socials">
+          <a
+            href="https://www.facebook.com/share/1FmBVUvUYc/?mibextid=wwXIfr"
+            aria-label="facebook"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="Blue"
+              class="facebook"
+            >
+              <path
+                d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"
+              />
+            </svg>
+          </a>
+          <a  
+            href="https://www.instagram.com/proactivemindinitiative?fbclid=IwY2xjawR1OY9leHRuA2FlbQIxMABicmlkETFzU1J0T2xrS2hzTm53UlpPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHsbDjadqLBDyonFG_xKPCPcog2mNz0eSao02wHXnOHmPpdnUugFWJzjQXUfe_aem_BJGgo_xNihrgdiCA2WHmJA"
+            aria-label="Instagram"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="white"
+              class="instagram"
+            >
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://www.facebook.com/share/1FmBVUvUYc/?mibextid=wwXIfr"
+            aria-label="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" class="linkedin">
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"
+              />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+<script src="index2.js"></script>

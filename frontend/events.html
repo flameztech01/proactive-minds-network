@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Non Govermental organization" />
+     <meta
+      name="keywords"
+      content="Proactive Mind Initiative, leadership, youth empowerment"
+    />
+    <meta name="author" content="Proactive Mind Initiative" />
+    <link rel="shortcut icon" href="Pics/whit_trans_logo-removebg-preview.png" type="image/x-icon">
+    <title>YES BL Summit 3.0 | Proactive Mind Initiative</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="events.css" />
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" class="nav-brand">
+        <img
+          class="nav-logo"
+          src="Pics/whit_trans_logo-removebg-preview.png"
+          alt="Proactive Mind Initiative Logo"
+        />
+        <div class="brand-name">
+          <span class="brand-top">Proactive Mind</span>
+          <span class="brand-sub">Initiative</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#programs">Community</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html" onclick="closeMenu()">Home</a>
+      <a href="index.html#programs" onclick="closeMenu()">Community</a>
+      <a href="contact.html" onclick="closeMenu()">Contact</a>
+    </nav>
+
+    <section id="summit-hero">
+      <div class="summit-hero-bg"></div>
+      <div class="summit-hero-overlay"></div>
+      <div class="summit-hero-grid"></div>
+
+      <div class="summit-hero-content">
+        <span class="hero-mini-tag">Flagship Event</span>
+
+        <h1 class="summit-title">
+          YES BL
+          <span>SUMMIT 3.0</span>
+        </h1>
+
+        <p class="summit-subtext">
+          A transformational gathering designed to awaken clarity, leadership,
+          vision, and purposeful action in the hearts of young people,
+          professionals, and future leaders.
+        </p>
+
+        <div class="summit-meta">
+          <div class="meta-box">
+            <span class="meta-label">Date</span>
+            <strong>June 27, 2026</strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Venue</span>
+            <strong>CBN, Uniport</strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Main Event</span>
+            <strong>10:00 AM</strong>
+          </div>
+        </div>
+
+        <div class="summit-actions">
+          <a href="https://bit.ly/YESBLS3" class="btn-primary btn-arrow"
+            >Register Now</a
+          >
+        </div>
+      </div>
+
+      <div class="hero-bottom-fade"></div>
+    </section>
+
+    <section id="summit-about">
+      <div class="summit-about-inner">
+        <div class="summit-about-text reveal">
+          <span class="section-tag">About The Summit</span>
+          <div class="section-divider"></div>
+
+          <h2>What is <em>YES BL Summit?</em></h2>
+
+          <p>
+            The YES BL Summit (Young Enterprising and steering Business &
+            Leadership Summit) is a youth centric event series organized by the
+            ProActive Mind Initiative and its founder, Precious Chiemeka Idika.
+            The summit focuses on empowering Gen Z and Alpha Youths with
+            practical business skills, mentorship, and leadership training.
+          </p>
+
+          <p>
+            It is our annual summit where we congregate thousands of young
+            people from different primary schools, colleges, high schools,
+            universities, churches, street, ghettos etc. under one roof and do
+            the business of the day, which is nothing less than inculcating and
+            imbibing the virtue of proactiveness and godliness amongst others
+            into them.
+          </p>
+
+          <p>
+            The Summit is a fully interactive one where every young person will
+            always anticipate and look out for because of its relevance to
+            individual development and nation building. It is packed full with
+            activities that are youth centric. Outstanding delegates/ attendees
+            will be nominated by their school, organization, church etc. and
+            given a platform to exhibit their potentials, talents and
+            achievements on that day.
+          </p>
+
+          <div class="summit-about-actions">
+            <a href="gallery.html" class="btn-outline btn-arrow"
+              >Explore Our Gallery</a
+            >
+          </div>
+        </div>
+
+        <div class="summit-about-card reveal reveal-d1">
+          <div class="about-card-glow"></div>
+          <div class="about-card-content">
+            <span class="about-card-tag">YES BL 3.0</span>
+            <h3>Built for thinkers, dreamers, leaders, and doers.</h3>
+            <p>
+              Every summit experience is intentionally curated to spark personal
+              transformation, courageous decisions, and long-term growth.
+            </p>
+
+            <div class="about-stats">
+              <div>
+                <strong>1500+</strong>
+                <span>Expected Attendees</span>
+              </div>
+              <div>
+                <strong>10+</strong>
+                <span>Speakers & Mentors</span>
+              </div>
+              <div>
+                <strong>1</strong>
+                <span>Powerful Experience</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="summit-countdown">
+      <div class="countdown-wrap reveal">
+        <div class="countdown-copy">
+          <span class="section-tag">Event Countdown</span>
+          <h2>Countdown to <em>YES BL Summit 3.0</em></h2>
+          <p>
+            The next transformational gathering is approaching. Mark your
+            calendar and prepare for a powerful day of clarity, leadership,
+            growth, and meaningful connection.
+          </p>
+        </div>
+
+        <div class="countdown-boxes" id="countdown">
+          <div class="count-box">
+            <span id="days">00</span>
+            <small>Days</small>
+          </div>
+          <div class="count-box">
+            <span id="hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="count-box">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+          </div>
+          <div class="count-box">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="summit-speakers">
+      <div class="speakers-header reveal">
+        <span class="section-tag">Featured Speakers</span>
+        <h2>Voices Shaping the <em>Conversation</em></h2>
+        <p>
+          Meet some of the minds, mentors, and leaders bringing insight,
+          experience, and inspiration to the summit stage.
+        </p>
+      </div>
+
+      <div class="speakers-grid">
+        <article class="speaker-card reveal reveal-d1">
+          <div class="speaker-img-wrap">
+            <img src="Speakers/proa3.jpeg" alt="proa official .jpeg" />
+            <div class="speaker-overlay"></div>
+          </div>
+          <div class="speaker-body">
+            <span class="speaker-tag">Host</span>
+            <h3>Mr. Precious Chiemeka Idika</h3>
+            <p class="speaker-role">Founder Proactive Minds Initiative</p>
+            <p class="speaker-desc">
+              Businessman, Professional Photographer, Media Expert/ Consultant,
+              Speaker and Philanthropist, He is the initiator of 10k Youth Walk
+              and convener of the YOUNG, ENTERPRISING AND STEERING BUSINESS AND
+              LEADERSHIP SUMMIT FOR GEN Zs AND ALPHAs.
+            </p>
+          </div>
+        </article>
+
+        <article class="speaker-card reveal reveal-d2">
+          <div class="speaker-img-wrap">
+            <img
+              src="Speakers/Sir Nwaobilor Nwadinma Ananaba.jpeg"
+              alt="Sir Nwaobilor Nwadinma Ananaba.jpeg"
+            />
+            <div class="speaker-overlay"></div>
+          </div>
+          <div class="speaker-body">
+            <span class="speaker-tag">Guest Speaker</span>
+            <h3>Sir Nwaobilor Nwadinma Ananaba</h3>
+            <p class="speaker-role">
+              Hon. Commissioner for Sports and Youth Development, Abia State
+            </p>
+            <p class="speaker-desc">
+              A consummate sports administrator who has been passionate about
+              sports since his childhood, Today, Obiaba Football Academy is one
+              of the best-managed academies in Nigeria and one of the best in
+              Africa.
+            </p>
+          </div>
+        </article>
+
+        <article class="speaker-card reveal reveal-d2">
+          <div class="speaker-img-wrap">
+            <img src="Speakers/KO BABA.jpeg" alt="KO BABA.jpeg" />
+            <div class="speaker-overlay"></div>
+          </div>
+          <div class="speaker-body">
+            <span class="speaker-tag">Guest Speaker</span>
+            <h3>KO.BABA</h3>
+            <p class="speaker-role">
+              One of Nigeria’s finest and multiple award-winning stand-up
+              comedian
+            </p>
+            <p class="speaker-desc">
+              Master of Humor, very articulate, considerate, reliable,
+              resourceful, original, and oratorical. He has a reputation for
+              delivering clean and classy jokes. He is very spontaneous,
+              creative, charismatic, and an entrepreneurial-minded entertainer
+              with a degree in marketing.
+            </p>
+          </div>
+        </article>
+
+        <article class="speaker-card reveal">
+          <div class="speaker-img-wrap">
+            <img
+              src="Speakers/Dr. Ella Chioma Ezeadilieje.jpeg"
+              alt="Dr. Ella Chioma Ezeadilieje.jpeg"
+            />
+            <div class="speaker-overlay"></div>
+          </div>
+          <div class="speaker-body">
+            <span class="speaker-tag">Guest Speaker</span>
+            <h3>Dr. Ella Chioma Ezeadilieje</h3>
+            <p class="speaker-role">
+              Lecturer in the Department of International Relations and HOD,
+              Development of the Nigerian British University.
+            </p>
+            <p class="speaker-desc">
+              A serial entrepreneur and advocate for women, Dr. Ella wears many
+              hats. She is the convener of the Business, Balance & Beyond
+              Summit, one of Port Harcourt’s premier business and personal
+              development events
+            </p>
+          </div>
+        </article>
+
+        <article class="speaker-card reveal">
+          <div class="speaker-img-wrap">
+            <img
+              src="Speakers/Engr. Jonathan David.jpeg"
+              alt="Engr. Jonathan David"
+            />
+            <div class="speaker-overlay"></div>
+          </div>
+          <div class="speaker-body">
+            <span class="speaker-tag">Guest Speaker</span>
+            <h3>Engr. Jonathan David</h3>
+            <p class="speaker-role">
+              Founder and CEO of the Maintenance Institute Africa
+            </p>
+            <p class="speaker-desc">
+              18+ years of experience and training in Leading and Managing
+              Maintenance and Reliability of Assets spanning Oil and Gas,
+              Renewable energy, and Manufacturing/processing industries
+            </p>
+          </div>
+        </article>
+
+        <article class="speaker-card reveal">
+          <div class="speaker-img-wrap">
+            <img
+              src="Speakers/Bridget Ibinabo Alabo.jpeg"
+              alt="Bridget Ibinabo Alabo.jpeg"
+            />
+            <div class="speaker-overlay"></div>
+          </div>
+          <div class="speaker-body">
+            <span class="speaker-tag">Guest Speaker</span>
+            <h3>Mrs. Bridget Ibinabo Alabo</h3>
+            <p class="speaker-role">
+              Founder and Creative Director of IBA Atelier
+            </p>
+            <p class="speaker-desc">
+              A fashion brand focused on bespoke and ready to wear pieces that
+              reflect sophistication and Afro centric elegance. Driven by a
+              passion for growth.
+            </p>
+          </div>
+        </article>
+
+        <article class="speaker-card reveal reveal-d1">
+          <div class="speaker-img-wrap">
+            <img
+              src="Speakers/Dunamis Shiloh Okonwor.PNG"
+              alt="Dunamis Shiloh Okonwor.PNG"
+            />
+            <div class="speaker-overlay"></div>
+          </div>
+          <div class="speaker-body">
+            <span class="speaker-tag">Guest Speaker</span>
+            <h3>Mr. Dunamis Shiloh Okonwor</h3>
+            <p class="speaker-role">
+              Godded Seed Community (President & Founder)
+            </p>
+            <p class="speaker-desc">
+              With deep expertise spanning growth, branding, marketing
+              communications, project management, and management strategy,
+              Shiloh has driven success for top brands in and outside Nigeria.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="summit-schedule">
+      <div class="schedule-header reveal">
+        <span class="section-tag">Event Flow</span>
+        <h2>The Summit <em>Schedule</em></h2>
+        <p>
+          A carefully curated experience designed to move attendees from arrival
+          to activation.
+        </p>
+      </div>
+
+      <div class="schedule-list">
+        <div class="schedule-item reveal">
+          <div class="schedule-time">09:00 AM</div>
+          <div class="schedule-dot"></div>
+          <div class="schedule-content">
+            <h3>Guest Arrival & Registration</h3>
+            <p>
+              Attendees arrive, check in, settle into the environment, and begin
+              connecting before the formal opening.
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-item reveal reveal-d1">
+          <div class="schedule-time">10:00 AM</div>
+          <div class="schedule-dot"></div>
+          <div class="schedule-content">
+            <h3>Opening Session</h3>
+            <p>
+              Welcome remarks, summit vision, atmosphere setting, and a call
+              into the core theme of YES BL Summit 3.0.
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-item reveal reveal-d2">
+          <div class="schedule-time">11:00 AM</div>
+          <div class="schedule-dot"></div>
+          <div class="schedule-content">
+            <h3>Keynote Address</h3>
+            <p>
+              A high-impact keynote session focused on proactive living,
+              leadership, and purposeful action in a changing world.
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-item reveal">
+          <div class="schedule-time">12:15 PM</div>
+          <div class="schedule-dot"></div>
+          <div class="schedule-content">
+            <h3>Panel Conversation</h3>
+            <p>
+              A practical and honest conversation with invited speakers on
+              growth, vision, opportunities, and resilience.
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-item reveal reveal-d1">
+          <div class="schedule-time">01:30 PM</div>
+          <div class="schedule-dot"></div>
+          <div class="schedule-content">
+            <h3>Networking Break</h3>
+            <p>
+              Time for reflection, connection, conversations, photographs, and
+              relationship building.
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-item reveal reveal-d2">
+          <div class="schedule-time">02:15 PM</div>
+          <div class="schedule-dot"></div>
+          <div class="schedule-content">
+            <h3>Mentorship & Activation Session</h3>
+            <p>
+              A focused session designed to help participants translate
+              inspiration into decisions, plans, and next steps.
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-item reveal">
+          <div class="schedule-time">04:00 PM</div>
+          <div class="schedule-dot"></div>
+          <div class="schedule-content">
+            <h3>Closing Charge</h3>
+            <p>
+              Final reflections, call to action, summit closing moments, and
+              intentional send-off.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="summit-cta">
+      <div class="cta-bg"></div>
+      <div class="summit-cta-inner reveal">
+        <span class="section-tag">Join The Movement</span>
+        <h2>Reserve Your Place at <em>YES BL Summit 3.0</em></h2>
+        <p>
+          Step into a space designed to stretch your thinking, refine your
+          vision, and move you toward intentional action.
+        </p>
+        <div class="cta-row">
+          <a href="https://bit.ly/YESBLS3" class="btn-primary btn-arrow"
+            >Register Now</a
+          >
+          <a href="index.html" class="btn-outline btn-arrow">Back to Home</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-brand">
+            <img
+              class="footer-logo"
+              src="Pics/whit_trans_logo-removebg-preview.png"
+              alt="Logo"
+            />
+            <span class="footer-name">Proactive Mind Initiative</span>
+          </a>
+          <p class="footer-desc">
+            A movement dedicated to shaping human potential through clarity,
+            purpose, and intentional growth one mind at a time.
+          </p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="index.html#programs">Community</a></li>
+              <li><a href="executives.html">Leadership</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Programs</h4>
+            <ul>
+              <li><a href="ladies.html">Proactive Ladies Network</a></li>
+              <li><a href="media.html">Proactive Media </a></li>
+              <li><a href="ceo.html">CEO Office</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          © 2026 Proactive Mind Initiative. All rights reserved.
+        </p>
+        <div class="footer-socials">
+          <a
+            href="https://www.facebook.com/share/1FmBVUvUYc/?mibextid=wwXIfr"
+            aria-label="facebook"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="Blue"
+              class="facebook"
+            >
+              <path
+                d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://www.instagram.com/proactivemindinitiative?fbclid=IwY2xjawR1OY9leHRuA2FlbQIxMABicmlkETFzU1J0T2xrS2hzTm53UlpPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHsbDjadqLBDyonFG_xKPCPcog2mNz0eSao02wHXnOHmPpdnUugFWJzjQXUfe_aem_BJGgo_xNihrgdiCA2WHmJA"
+            aria-label="Instagram"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="white"
+              class="instagram"
+            >
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://www.facebook.com/share/1FmBVUvUYc/?mibextid=wwXIfr"
+            aria-label="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" class="linkedin">
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"
+              />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
